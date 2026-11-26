@@ -43,6 +43,7 @@ Leet Code Solutions
 | [0414-third-maximum-number](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0414-third-maximum-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0628-maximum-product-of-three-numbers/) | Easy |
 | [0739-daily-temperatures](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0739-daily-temperatures/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1089-duplicate-zeros](https://github.com/surya0352/leet-code/tree/main/C++/Easy/1089-duplicate-zeros/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/surya0352/leet-code/tree/main/C++/Easy/1207-unique-number-of-occurrences/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/surya0352/leet-code/tree/main/C++/Easy/1232-check-if-it-is-a-straight-line/) | Easy |
@@ -232,6 +233,7 @@ Leet Code Solutions
 | [0145-binary-tree-postorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0145-binary-tree-postorder-traversal/) | Easy |
 | [0739-daily-temperatures](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0739-daily-temperatures/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,6 +307,7 @@ Leet Code Solutions
 | [0700-search-in-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -329,6 +332,7 @@ Leet Code Solutions
 | [0700-search-in-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -361,6 +365,7 @@ Leet Code Solutions
 | [0450-delete-node-in-a-bst](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Easy/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -387,4 +392,5 @@ Leet Code Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/surya0352/leet-code/tree/main/C++/Medium/0739-daily-temperatures/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/surya0352/leet-code/tree/main/C++/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 <!---LeetCode Topics End-->
